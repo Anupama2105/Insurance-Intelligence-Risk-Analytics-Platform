@@ -1,0 +1,15 @@
+django
+djangorestframework
+django-environ
+mysqlclient
+djangorestframework-simplejwt
+cryptography
+pandas
+scikit-learn
+xgboost
+joblib
+gunicorn
+drf-yasg
+django-cors-headers
+numpy
+scipy
